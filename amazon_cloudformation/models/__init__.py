@@ -1,0 +1,1418 @@
+from . import enums
+from .account_gate_result import AccountGateResult, AccountGateResultDict
+from .account_limit import AccountLimit, AccountLimitDict
+from .action_activate_organizations_access_request import (
+    ActionActivateOrganizationsAccessRequest,
+    ActionActivateOrganizationsAccessRequestDict,
+)
+from .action_activate_type_request import ActionActivateTypeRequest, ActionActivateTypeRequestDict
+from .action_batch_describe_type_configurations_request import (
+    ActionBatchDescribeTypeConfigurationsRequest,
+    ActionBatchDescribeTypeConfigurationsRequestDict,
+)
+from .action_cancel_update_stack_request import ActionCancelUpdateStackRequest, ActionCancelUpdateStackRequestDict
+from .action_continue_update_rollback_request import (
+    ActionContinueUpdateRollbackRequest,
+    ActionContinueUpdateRollbackRequestDict,
+)
+from .action_create_change_set_request import ActionCreateChangeSetRequest, ActionCreateChangeSetRequestDict
+from .action_create_generated_template_request import (
+    ActionCreateGeneratedTemplateRequest,
+    ActionCreateGeneratedTemplateRequestDict,
+)
+from .action_create_stack_instances_request import (
+    ActionCreateStackInstancesRequest,
+    ActionCreateStackInstancesRequestDict,
+)
+from .action_create_stack_refactor_request import ActionCreateStackRefactorRequest, ActionCreateStackRefactorRequestDict
+from .action_create_stack_request import ActionCreateStackRequest, ActionCreateStackRequestDict
+from .action_create_stack_set_request import ActionCreateStackSetRequest, ActionCreateStackSetRequestDict
+from .action_deactivate_organizations_access_request import (
+    ActionDeactivateOrganizationsAccessRequest,
+    ActionDeactivateOrganizationsAccessRequestDict,
+)
+from .action_deactivate_type_request import ActionDeactivateTypeRequest, ActionDeactivateTypeRequestDict
+from .action_delete_change_set_request import ActionDeleteChangeSetRequest, ActionDeleteChangeSetRequestDict
+from .action_delete_generated_template_request import (
+    ActionDeleteGeneratedTemplateRequest,
+    ActionDeleteGeneratedTemplateRequestDict,
+)
+from .action_delete_stack_instances_request import (
+    ActionDeleteStackInstancesRequest,
+    ActionDeleteStackInstancesRequestDict,
+)
+from .action_delete_stack_request import ActionDeleteStackRequest, ActionDeleteStackRequestDict
+from .action_delete_stack_set_request import ActionDeleteStackSetRequest, ActionDeleteStackSetRequestDict
+from .action_deregister_type_request import ActionDeregisterTypeRequest, ActionDeregisterTypeRequestDict
+from .action_describe_account_limits_request import (
+    ActionDescribeAccountLimitsRequest,
+    ActionDescribeAccountLimitsRequestDict,
+)
+from .action_describe_change_set_hooks_request import (
+    ActionDescribeChangeSetHooksRequest,
+    ActionDescribeChangeSetHooksRequestDict,
+)
+from .action_describe_change_set_request import ActionDescribeChangeSetRequest, ActionDescribeChangeSetRequestDict
+from .action_describe_events_request import ActionDescribeEventsRequest, ActionDescribeEventsRequestDict
+from .action_describe_generated_template_request import (
+    ActionDescribeGeneratedTemplateRequest,
+    ActionDescribeGeneratedTemplateRequestDict,
+)
+from .action_describe_organizations_access_request import (
+    ActionDescribeOrganizationsAccessRequest,
+    ActionDescribeOrganizationsAccessRequestDict,
+)
+from .action_describe_publisher_request import ActionDescribePublisherRequest, ActionDescribePublisherRequestDict
+from .action_describe_resource_scan_request import (
+    ActionDescribeResourceScanRequest,
+    ActionDescribeResourceScanRequestDict,
+)
+from .action_describe_stack_drift_detection_status_request import (
+    ActionDescribeStackDriftDetectionStatusRequest,
+    ActionDescribeStackDriftDetectionStatusRequestDict,
+)
+from .action_describe_stack_events_request import ActionDescribeStackEventsRequest, ActionDescribeStackEventsRequestDict
+from .action_describe_stack_instance_request import (
+    ActionDescribeStackInstanceRequest,
+    ActionDescribeStackInstanceRequestDict,
+)
+from .action_describe_stack_refactor_request import (
+    ActionDescribeStackRefactorRequest,
+    ActionDescribeStackRefactorRequestDict,
+)
+from .action_describe_stack_resource_drifts_request import (
+    ActionDescribeStackResourceDriftsRequest,
+    ActionDescribeStackResourceDriftsRequestDict,
+)
+from .action_describe_stack_resource_request import (
+    ActionDescribeStackResourceRequest,
+    ActionDescribeStackResourceRequestDict,
+)
+from .action_describe_stack_resources_request import (
+    ActionDescribeStackResourcesRequest,
+    ActionDescribeStackResourcesRequestDict,
+)
+from .action_describe_stack_set_operation_request import (
+    ActionDescribeStackSetOperationRequest,
+    ActionDescribeStackSetOperationRequestDict,
+)
+from .action_describe_stack_set_request import ActionDescribeStackSetRequest, ActionDescribeStackSetRequestDict
+from .action_describe_stacks_request import ActionDescribeStacksRequest, ActionDescribeStacksRequestDict
+from .action_describe_type_registration_request import (
+    ActionDescribeTypeRegistrationRequest,
+    ActionDescribeTypeRegistrationRequestDict,
+)
+from .action_describe_type_request import ActionDescribeTypeRequest, ActionDescribeTypeRequestDict
+from .action_detect_stack_drift_request import ActionDetectStackDriftRequest, ActionDetectStackDriftRequestDict
+from .action_detect_stack_resource_drift_request import (
+    ActionDetectStackResourceDriftRequest,
+    ActionDetectStackResourceDriftRequestDict,
+)
+from .action_detect_stack_set_drift_request import (
+    ActionDetectStackSetDriftRequest,
+    ActionDetectStackSetDriftRequestDict,
+)
+from .action_estimate_template_cost_request import (
+    ActionEstimateTemplateCostRequest,
+    ActionEstimateTemplateCostRequestDict,
+)
+from .action_execute_change_set_request import ActionExecuteChangeSetRequest, ActionExecuteChangeSetRequestDict
+from .action_execute_stack_refactor_request import (
+    ActionExecuteStackRefactorRequest,
+    ActionExecuteStackRefactorRequestDict,
+)
+from .action_get_generated_template_request import (
+    ActionGetGeneratedTemplateRequest,
+    ActionGetGeneratedTemplateRequestDict,
+)
+from .action_get_hook_result_request import ActionGetHookResultRequest, ActionGetHookResultRequestDict
+from .action_get_stack_policy_request import ActionGetStackPolicyRequest, ActionGetStackPolicyRequestDict
+from .action_get_template_request import ActionGetTemplateRequest, ActionGetTemplateRequestDict
+from .action_get_template_summary_request import ActionGetTemplateSummaryRequest, ActionGetTemplateSummaryRequestDict
+from .action_import_stacks_to_stack_set_request import (
+    ActionImportStacksToStackSetRequest,
+    ActionImportStacksToStackSetRequestDict,
+)
+from .action_list_change_sets_request import ActionListChangeSetsRequest, ActionListChangeSetsRequestDict
+from .action_list_exports_request import ActionListExportsRequest, ActionListExportsRequestDict
+from .action_list_generated_templates_request import (
+    ActionListGeneratedTemplatesRequest,
+    ActionListGeneratedTemplatesRequestDict,
+)
+from .action_list_hook_results_request import ActionListHookResultsRequest, ActionListHookResultsRequestDict
+from .action_list_imports_request import ActionListImportsRequest, ActionListImportsRequestDict
+from .action_list_resource_scan_related_resources_request import (
+    ActionListResourceScanRelatedResourcesRequest,
+    ActionListResourceScanRelatedResourcesRequestDict,
+)
+from .action_list_resource_scan_resources_request import (
+    ActionListResourceScanResourcesRequest,
+    ActionListResourceScanResourcesRequestDict,
+)
+from .action_list_resource_scans_request import ActionListResourceScansRequest, ActionListResourceScansRequestDict
+from .action_list_stack_instance_resource_drifts_request import (
+    ActionListStackInstanceResourceDriftsRequest,
+    ActionListStackInstanceResourceDriftsRequestDict,
+)
+from .action_list_stack_instances_request import ActionListStackInstancesRequest, ActionListStackInstancesRequestDict
+from .action_list_stack_refactor_actions_request import (
+    ActionListStackRefactorActionsRequest,
+    ActionListStackRefactorActionsRequestDict,
+)
+from .action_list_stack_refactors_request import ActionListStackRefactorsRequest, ActionListStackRefactorsRequestDict
+from .action_list_stack_resources_request import ActionListStackResourcesRequest, ActionListStackResourcesRequestDict
+from .action_list_stack_set_auto_deployment_targets_request import (
+    ActionListStackSetAutoDeploymentTargetsRequest,
+    ActionListStackSetAutoDeploymentTargetsRequestDict,
+)
+from .action_list_stack_set_operation_results_request import (
+    ActionListStackSetOperationResultsRequest,
+    ActionListStackSetOperationResultsRequestDict,
+)
+from .action_list_stack_set_operations_request import (
+    ActionListStackSetOperationsRequest,
+    ActionListStackSetOperationsRequestDict,
+)
+from .action_list_stack_sets_request import ActionListStackSetsRequest, ActionListStackSetsRequestDict
+from .action_list_stacks_request import ActionListStacksRequest, ActionListStacksRequestDict
+from .action_list_type_registrations_request import (
+    ActionListTypeRegistrationsRequest,
+    ActionListTypeRegistrationsRequestDict,
+)
+from .action_list_type_versions_request import ActionListTypeVersionsRequest, ActionListTypeVersionsRequestDict
+from .action_list_types_request import ActionListTypesRequest, ActionListTypesRequestDict
+from .action_publish_type_request import ActionPublishTypeRequest, ActionPublishTypeRequestDict
+from .action_record_handler_progress_request import (
+    ActionRecordHandlerProgressRequest,
+    ActionRecordHandlerProgressRequestDict,
+)
+from .action_register_publisher_request import ActionRegisterPublisherRequest, ActionRegisterPublisherRequestDict
+from .action_register_type_request import ActionRegisterTypeRequest, ActionRegisterTypeRequestDict
+from .action_rollback_stack_request import ActionRollbackStackRequest, ActionRollbackStackRequestDict
+from .action_set_stack_policy_request import ActionSetStackPolicyRequest, ActionSetStackPolicyRequestDict
+from .action_set_type_configuration_request import (
+    ActionSetTypeConfigurationRequest,
+    ActionSetTypeConfigurationRequestDict,
+)
+from .action_set_type_default_version_request import (
+    ActionSetTypeDefaultVersionRequest,
+    ActionSetTypeDefaultVersionRequestDict,
+)
+from .action_signal_resource_request import ActionSignalResourceRequest, ActionSignalResourceRequestDict
+from .action_start_resource_scan_request import ActionStartResourceScanRequest, ActionStartResourceScanRequestDict
+from .action_stop_stack_set_operation_request import (
+    ActionStopStackSetOperationRequest,
+    ActionStopStackSetOperationRequestDict,
+)
+from .action_test_type_request import ActionTestTypeRequest, ActionTestTypeRequestDict
+from .action_update_generated_template_request import (
+    ActionUpdateGeneratedTemplateRequest,
+    ActionUpdateGeneratedTemplateRequestDict,
+)
+from .action_update_stack_instances_request import (
+    ActionUpdateStackInstancesRequest,
+    ActionUpdateStackInstancesRequestDict,
+)
+from .action_update_stack_request import ActionUpdateStackRequest, ActionUpdateStackRequestDict
+from .action_update_stack_set_request import ActionUpdateStackSetRequest, ActionUpdateStackSetRequestDict
+from .action_update_termination_protection_request import (
+    ActionUpdateTerminationProtectionRequest,
+    ActionUpdateTerminationProtectionRequestDict,
+)
+from .action_validate_template_request import ActionValidateTemplateRequest, ActionValidateTemplateRequestDict
+from .activate_type_input import ActivateTypeInput, ActivateTypeInputDict
+from .activate_type_output import ActivateTypeOutput, ActivateTypeOutputDict
+from .already_exists_exception import AlreadyExistsException, AlreadyExistsExceptionDict
+from .already_exists_exception_error import AlreadyExistsExceptionError, AlreadyExistsExceptionErrorDict
+from .annotation import Annotation, AnnotationDict
+from .auto_deployment import AutoDeployment, AutoDeploymentDict
+from .batch_describe_type_configurations_error import (
+    BatchDescribeTypeConfigurationsError,
+    BatchDescribeTypeConfigurationsErrorDict,
+)
+from .batch_describe_type_configurations_input import (
+    BatchDescribeTypeConfigurationsInput,
+    BatchDescribeTypeConfigurationsInputDict,
+)
+from .batch_describe_type_configurations_output import (
+    BatchDescribeTypeConfigurationsOutput,
+    BatchDescribeTypeConfigurationsOutputDict,
+)
+from .cancel_update_stack_input import CancelUpdateStackInput, CancelUpdateStackInputDict
+from .cfn_registry_exception import CfnRegistryException, CfnRegistryExceptionDict
+from .cfn_registry_exception_error import CfnRegistryExceptionError, CfnRegistryExceptionErrorDict
+from .change import Change, ChangeDict
+from .change_set_hook import ChangeSetHook, ChangeSetHookDict
+from .change_set_hook_resource_target_details import (
+    ChangeSetHookResourceTargetDetails,
+    ChangeSetHookResourceTargetDetailsDict,
+)
+from .change_set_hook_target_details import ChangeSetHookTargetDetails, ChangeSetHookTargetDetailsDict
+from .change_set_not_found_exception import ChangeSetNotFoundException, ChangeSetNotFoundExceptionDict
+from .change_set_not_found_exception_error import ChangeSetNotFoundExceptionError, ChangeSetNotFoundExceptionErrorDict
+from .change_set_summary import ChangeSetSummary, ChangeSetSummaryDict
+from .concurrent_resources_limit_exceeded_exception import (
+    ConcurrentResourcesLimitExceededException,
+    ConcurrentResourcesLimitExceededExceptionDict,
+)
+from .concurrent_resources_limit_exceeded_exception_error import (
+    ConcurrentResourcesLimitExceededExceptionError,
+    ConcurrentResourcesLimitExceededExceptionErrorDict,
+)
+from .continue_update_rollback_input import ContinueUpdateRollbackInput, ContinueUpdateRollbackInputDict
+from .create_change_set_input import CreateChangeSetInput, CreateChangeSetInputDict
+from .create_change_set_output import CreateChangeSetOutput, CreateChangeSetOutputDict
+from .create_generated_template_input import CreateGeneratedTemplateInput, CreateGeneratedTemplateInputDict
+from .create_generated_template_output import CreateGeneratedTemplateOutput, CreateGeneratedTemplateOutputDict
+from .create_stack_input import CreateStackInput, CreateStackInputDict
+from .create_stack_instances_input import CreateStackInstancesInput, CreateStackInstancesInputDict
+from .create_stack_instances_output import CreateStackInstancesOutput, CreateStackInstancesOutputDict
+from .create_stack_output import CreateStackOutput, CreateStackOutputDict
+from .create_stack_refactor_input import CreateStackRefactorInput, CreateStackRefactorInputDict
+from .create_stack_refactor_output import CreateStackRefactorOutput, CreateStackRefactorOutputDict
+from .create_stack_set_input import CreateStackSetInput, CreateStackSetInputDict
+from .create_stack_set_output import CreateStackSetOutput, CreateStackSetOutputDict
+from .created_but_modified_exception import CreatedButModifiedException, CreatedButModifiedExceptionDict
+from .created_but_modified_exception_error import CreatedButModifiedExceptionError, CreatedButModifiedExceptionErrorDict
+from .deactivate_type_input import DeactivateTypeInput, DeactivateTypeInputDict
+from .delete_change_set_input import DeleteChangeSetInput, DeleteChangeSetInputDict
+from .delete_generated_template_input import DeleteGeneratedTemplateInput, DeleteGeneratedTemplateInputDict
+from .delete_stack_input import DeleteStackInput, DeleteStackInputDict
+from .delete_stack_instances_input import DeleteStackInstancesInput, DeleteStackInstancesInputDict
+from .delete_stack_instances_output import DeleteStackInstancesOutput, DeleteStackInstancesOutputDict
+from .delete_stack_set_input import DeleteStackSetInput, DeleteStackSetInputDict
+from .deployment_config import DeploymentConfig, DeploymentConfigDict
+from .deployment_targets import DeploymentTargets, DeploymentTargetsDict
+from .deregister_type_input import DeregisterTypeInput, DeregisterTypeInputDict
+from .describe_account_limits_input import DescribeAccountLimitsInput, DescribeAccountLimitsInputDict
+from .describe_account_limits_output import DescribeAccountLimitsOutput, DescribeAccountLimitsOutputDict
+from .describe_change_set_hooks_input import DescribeChangeSetHooksInput, DescribeChangeSetHooksInputDict
+from .describe_change_set_hooks_output import DescribeChangeSetHooksOutput, DescribeChangeSetHooksOutputDict
+from .describe_change_set_input import DescribeChangeSetInput, DescribeChangeSetInputDict
+from .describe_change_set_output import DescribeChangeSetOutput, DescribeChangeSetOutputDict
+from .describe_events_input import DescribeEventsInput, DescribeEventsInputDict
+from .describe_events_output import DescribeEventsOutput, DescribeEventsOutputDict
+from .describe_generated_template_input import DescribeGeneratedTemplateInput, DescribeGeneratedTemplateInputDict
+from .describe_generated_template_output import DescribeGeneratedTemplateOutput, DescribeGeneratedTemplateOutputDict
+from .describe_organizations_access_input import DescribeOrganizationsAccessInput, DescribeOrganizationsAccessInputDict
+from .describe_organizations_access_output import (
+    DescribeOrganizationsAccessOutput,
+    DescribeOrganizationsAccessOutputDict,
+)
+from .describe_publisher_input import DescribePublisherInput, DescribePublisherInputDict
+from .describe_publisher_output import DescribePublisherOutput, DescribePublisherOutputDict
+from .describe_resource_scan_input import DescribeResourceScanInput, DescribeResourceScanInputDict
+from .describe_resource_scan_output import DescribeResourceScanOutput, DescribeResourceScanOutputDict
+from .describe_stack_drift_detection_status_input import (
+    DescribeStackDriftDetectionStatusInput,
+    DescribeStackDriftDetectionStatusInputDict,
+)
+from .describe_stack_drift_detection_status_output import (
+    DescribeStackDriftDetectionStatusOutput,
+    DescribeStackDriftDetectionStatusOutputDict,
+)
+from .describe_stack_events_input import DescribeStackEventsInput, DescribeStackEventsInputDict
+from .describe_stack_events_output import DescribeStackEventsOutput, DescribeStackEventsOutputDict
+from .describe_stack_instance_input import DescribeStackInstanceInput, DescribeStackInstanceInputDict
+from .describe_stack_instance_output import DescribeStackInstanceOutput, DescribeStackInstanceOutputDict
+from .describe_stack_refactor_input import DescribeStackRefactorInput, DescribeStackRefactorInputDict
+from .describe_stack_refactor_output import DescribeStackRefactorOutput, DescribeStackRefactorOutputDict
+from .describe_stack_resource_drifts_input import DescribeStackResourceDriftsInput, DescribeStackResourceDriftsInputDict
+from .describe_stack_resource_drifts_output import (
+    DescribeStackResourceDriftsOutput,
+    DescribeStackResourceDriftsOutputDict,
+)
+from .describe_stack_resource_input import DescribeStackResourceInput, DescribeStackResourceInputDict
+from .describe_stack_resource_output import DescribeStackResourceOutput, DescribeStackResourceOutputDict
+from .describe_stack_resources_input import DescribeStackResourcesInput, DescribeStackResourcesInputDict
+from .describe_stack_resources_output import DescribeStackResourcesOutput, DescribeStackResourcesOutputDict
+from .describe_stack_set_input import DescribeStackSetInput, DescribeStackSetInputDict
+from .describe_stack_set_operation_input import DescribeStackSetOperationInput, DescribeStackSetOperationInputDict
+from .describe_stack_set_operation_output import DescribeStackSetOperationOutput, DescribeStackSetOperationOutputDict
+from .describe_stack_set_output import DescribeStackSetOutput, DescribeStackSetOutputDict
+from .describe_stacks_input import DescribeStacksInput, DescribeStacksInputDict
+from .describe_stacks_output import DescribeStacksOutput, DescribeStacksOutputDict
+from .describe_type_input import DescribeTypeInput, DescribeTypeInputDict
+from .describe_type_output import DescribeTypeOutput, DescribeTypeOutputDict
+from .describe_type_registration_input import DescribeTypeRegistrationInput, DescribeTypeRegistrationInputDict
+from .describe_type_registration_output import DescribeTypeRegistrationOutput, DescribeTypeRegistrationOutputDict
+from .detect_stack_drift_input import DetectStackDriftInput, DetectStackDriftInputDict
+from .detect_stack_drift_output import DetectStackDriftOutput, DetectStackDriftOutputDict
+from .detect_stack_resource_drift_input import DetectStackResourceDriftInput, DetectStackResourceDriftInputDict
+from .detect_stack_resource_drift_output import DetectStackResourceDriftOutput, DetectStackResourceDriftOutputDict
+from .detect_stack_set_drift_input import DetectStackSetDriftInput, DetectStackSetDriftInputDict
+from .detect_stack_set_drift_output import DetectStackSetDriftOutput, DetectStackSetDriftOutputDict
+from .estimate_template_cost_input import EstimateTemplateCostInput, EstimateTemplateCostInputDict
+from .estimate_template_cost_output import EstimateTemplateCostOutput, EstimateTemplateCostOutputDict
+from .event_filter import EventFilter, EventFilterDict
+from .execute_change_set_input import ExecuteChangeSetInput, ExecuteChangeSetInputDict
+from .execute_stack_refactor_input import ExecuteStackRefactorInput, ExecuteStackRefactorInputDict
+from .export import Export, ExportDict
+from .generated_template_not_found_exception import (
+    GeneratedTemplateNotFoundException,
+    GeneratedTemplateNotFoundExceptionDict,
+)
+from .generated_template_not_found_exception_error import (
+    GeneratedTemplateNotFoundExceptionError,
+    GeneratedTemplateNotFoundExceptionErrorDict,
+)
+from .get_generated_template_input import GetGeneratedTemplateInput, GetGeneratedTemplateInputDict
+from .get_generated_template_output import GetGeneratedTemplateOutput, GetGeneratedTemplateOutputDict
+from .get_hook_result_input import GetHookResultInput, GetHookResultInputDict
+from .get_hook_result_output import GetHookResultOutput, GetHookResultOutputDict
+from .get_stack_policy_input import GetStackPolicyInput, GetStackPolicyInputDict
+from .get_stack_policy_output import GetStackPolicyOutput, GetStackPolicyOutputDict
+from .get_template_input import GetTemplateInput, GetTemplateInputDict
+from .get_template_output import GetTemplateOutput, GetTemplateOutputDict
+from .get_template_summary_input import GetTemplateSummaryInput, GetTemplateSummaryInputDict
+from .get_template_summary_output import GetTemplateSummaryOutput, GetTemplateSummaryOutputDict
+from .hook_result_not_found_exception import HookResultNotFoundException, HookResultNotFoundExceptionDict
+from .hook_result_not_found_exception_error import (
+    HookResultNotFoundExceptionError,
+    HookResultNotFoundExceptionErrorDict,
+)
+from .hook_result_summary import HookResultSummary, HookResultSummaryDict
+from .hook_target import HookTarget, HookTargetDict
+from .import_stacks_to_stack_set_input import ImportStacksToStackSetInput, ImportStacksToStackSetInputDict
+from .import_stacks_to_stack_set_output import ImportStacksToStackSetOutput, ImportStacksToStackSetOutputDict
+from .insufficient_capabilities_exception import (
+    InsufficientCapabilitiesException,
+    InsufficientCapabilitiesExceptionDict,
+)
+from .insufficient_capabilities_exception_error import (
+    InsufficientCapabilitiesExceptionError,
+    InsufficientCapabilitiesExceptionErrorDict,
+)
+from .invalid_change_set_status_exception import InvalidChangeSetStatusException, InvalidChangeSetStatusExceptionDict
+from .invalid_change_set_status_exception_error import (
+    InvalidChangeSetStatusExceptionError,
+    InvalidChangeSetStatusExceptionErrorDict,
+)
+from .invalid_operation_exception import InvalidOperationException, InvalidOperationExceptionDict
+from .invalid_operation_exception_error import InvalidOperationExceptionError, InvalidOperationExceptionErrorDict
+from .invalid_state_transition_exception import InvalidStateTransitionException, InvalidStateTransitionExceptionDict
+from .invalid_state_transition_exception_error import (
+    InvalidStateTransitionExceptionError,
+    InvalidStateTransitionExceptionErrorDict,
+)
+from .limit_exceeded_exception import LimitExceededException, LimitExceededExceptionDict
+from .limit_exceeded_exception_error import LimitExceededExceptionError, LimitExceededExceptionErrorDict
+from .list_change_sets_input import ListChangeSetsInput, ListChangeSetsInputDict
+from .list_change_sets_output import ListChangeSetsOutput, ListChangeSetsOutputDict
+from .list_exports_input import ListExportsInput, ListExportsInputDict
+from .list_exports_output import ListExportsOutput, ListExportsOutputDict
+from .list_generated_templates_input import ListGeneratedTemplatesInput, ListGeneratedTemplatesInputDict
+from .list_generated_templates_output import ListGeneratedTemplatesOutput, ListGeneratedTemplatesOutputDict
+from .list_hook_results_input import ListHookResultsInput, ListHookResultsInputDict
+from .list_hook_results_output import ListHookResultsOutput, ListHookResultsOutputDict
+from .list_imports_input import ListImportsInput, ListImportsInputDict
+from .list_imports_output import ListImportsOutput, ListImportsOutputDict
+from .list_resource_scan_related_resources_input import (
+    ListResourceScanRelatedResourcesInput,
+    ListResourceScanRelatedResourcesInputDict,
+)
+from .list_resource_scan_related_resources_output import (
+    ListResourceScanRelatedResourcesOutput,
+    ListResourceScanRelatedResourcesOutputDict,
+)
+from .list_resource_scan_resources_input import ListResourceScanResourcesInput, ListResourceScanResourcesInputDict
+from .list_resource_scan_resources_output import ListResourceScanResourcesOutput, ListResourceScanResourcesOutputDict
+from .list_resource_scans_input import ListResourceScansInput, ListResourceScansInputDict
+from .list_resource_scans_output import ListResourceScansOutput, ListResourceScansOutputDict
+from .list_stack_instance_resource_drifts_input import (
+    ListStackInstanceResourceDriftsInput,
+    ListStackInstanceResourceDriftsInputDict,
+)
+from .list_stack_instance_resource_drifts_output import (
+    ListStackInstanceResourceDriftsOutput,
+    ListStackInstanceResourceDriftsOutputDict,
+)
+from .list_stack_instances_input import ListStackInstancesInput, ListStackInstancesInputDict
+from .list_stack_instances_output import ListStackInstancesOutput, ListStackInstancesOutputDict
+from .list_stack_refactor_actions_input import ListStackRefactorActionsInput, ListStackRefactorActionsInputDict
+from .list_stack_refactor_actions_output import ListStackRefactorActionsOutput, ListStackRefactorActionsOutputDict
+from .list_stack_refactors_input import ListStackRefactorsInput, ListStackRefactorsInputDict
+from .list_stack_refactors_output import ListStackRefactorsOutput, ListStackRefactorsOutputDict
+from .list_stack_resources_input import ListStackResourcesInput, ListStackResourcesInputDict
+from .list_stack_resources_output import ListStackResourcesOutput, ListStackResourcesOutputDict
+from .list_stack_set_auto_deployment_targets_input import (
+    ListStackSetAutoDeploymentTargetsInput,
+    ListStackSetAutoDeploymentTargetsInputDict,
+)
+from .list_stack_set_auto_deployment_targets_output import (
+    ListStackSetAutoDeploymentTargetsOutput,
+    ListStackSetAutoDeploymentTargetsOutputDict,
+)
+from .list_stack_set_operation_results_input import (
+    ListStackSetOperationResultsInput,
+    ListStackSetOperationResultsInputDict,
+)
+from .list_stack_set_operation_results_output import (
+    ListStackSetOperationResultsOutput,
+    ListStackSetOperationResultsOutputDict,
+)
+from .list_stack_set_operations_input import ListStackSetOperationsInput, ListStackSetOperationsInputDict
+from .list_stack_set_operations_output import ListStackSetOperationsOutput, ListStackSetOperationsOutputDict
+from .list_stack_sets_input import ListStackSetsInput, ListStackSetsInputDict
+from .list_stack_sets_output import ListStackSetsOutput, ListStackSetsOutputDict
+from .list_stacks_input import ListStacksInput, ListStacksInputDict
+from .list_stacks_output import ListStacksOutput, ListStacksOutputDict
+from .list_type_registrations_input import ListTypeRegistrationsInput, ListTypeRegistrationsInputDict
+from .list_type_registrations_output import ListTypeRegistrationsOutput, ListTypeRegistrationsOutputDict
+from .list_type_versions_input import ListTypeVersionsInput, ListTypeVersionsInputDict
+from .list_type_versions_output import ListTypeVersionsOutput, ListTypeVersionsOutputDict
+from .list_types_input import ListTypesInput, ListTypesInputDict
+from .list_types_output import ListTypesOutput, ListTypesOutputDict
+from .live_resource_drift import LiveResourceDrift, LiveResourceDriftDict
+from .logging_config import LoggingConfig, LoggingConfigDict
+from .managed_execution import ManagedExecution, ManagedExecutionDict
+from .module_info import ModuleInfo, ModuleInfoDict
+from .operation_entry import OperationEntry, OperationEntryDict
+from .operation_event import OperationEvent, OperationEventDict
+from .operation_id_already_exists_exception import (
+    OperationIdAlreadyExistsException,
+    OperationIdAlreadyExistsExceptionDict,
+)
+from .operation_id_already_exists_exception_error import (
+    OperationIdAlreadyExistsExceptionError,
+    OperationIdAlreadyExistsExceptionErrorDict,
+)
+from .operation_in_progress_exception import OperationInProgressException, OperationInProgressExceptionDict
+from .operation_in_progress_exception_error import (
+    OperationInProgressExceptionError,
+    OperationInProgressExceptionErrorDict,
+)
+from .operation_not_found_exception import OperationNotFoundException, OperationNotFoundExceptionDict
+from .operation_not_found_exception_error import OperationNotFoundExceptionError, OperationNotFoundExceptionErrorDict
+from .operation_result_filter import OperationResultFilter, OperationResultFilterDict
+from .output import Output, OutputDict
+from .parameter import Parameter, ParameterDict
+from .parameter_constraints import ParameterConstraints, ParameterConstraintsDict
+from .parameter_declaration import ParameterDeclaration, ParameterDeclarationDict
+from .physical_resource_id_context_key_value_pair import (
+    PhysicalResourceIdContextKeyValuePair,
+    PhysicalResourceIdContextKeyValuePairDict,
+)
+from .property_difference import PropertyDifference, PropertyDifferenceDict
+from .publish_type_input import PublishTypeInput, PublishTypeInputDict
+from .publish_type_output import PublishTypeOutput, PublishTypeOutputDict
+from .record_handler_progress_input import RecordHandlerProgressInput, RecordHandlerProgressInputDict
+from .register_publisher_input import RegisterPublisherInput, RegisterPublisherInputDict
+from .register_publisher_output import RegisterPublisherOutput, RegisterPublisherOutputDict
+from .register_type_input import RegisterTypeInput, RegisterTypeInputDict
+from .register_type_output import RegisterTypeOutput, RegisterTypeOutputDict
+from .required_activated_type import RequiredActivatedType, RequiredActivatedTypeDict
+from .resource_change import ResourceChange, ResourceChangeDict
+from .resource_change_detail import ResourceChangeDetail, ResourceChangeDetailDict
+from .resource_definition import ResourceDefinition, ResourceDefinitionDict
+from .resource_detail import ResourceDetail, ResourceDetailDict
+from .resource_drift_ignored_attribute import ResourceDriftIgnoredAttribute, ResourceDriftIgnoredAttributeDict
+from .resource_identifier_summary import ResourceIdentifierSummary, ResourceIdentifierSummaryDict
+from .resource_location import ResourceLocation, ResourceLocationDict
+from .resource_mapping import ResourceMapping, ResourceMappingDict
+from .resource_mapping_aws_cloud_formation_stack_refactor_api import (
+    ResourceMappingAwsCloudFormationStackRefactorApi,
+    ResourceMappingAwsCloudFormationStackRefactorApiDict,
+)
+from .resource_scan_in_progress_exception import ResourceScanInProgressException, ResourceScanInProgressExceptionDict
+from .resource_scan_in_progress_exception_error import (
+    ResourceScanInProgressExceptionError,
+    ResourceScanInProgressExceptionErrorDict,
+)
+from .resource_scan_not_found_exception import ResourceScanNotFoundException, ResourceScanNotFoundExceptionDict
+from .resource_scan_not_found_exception_error import (
+    ResourceScanNotFoundExceptionError,
+    ResourceScanNotFoundExceptionErrorDict,
+)
+from .resource_scan_summary import ResourceScanSummary, ResourceScanSummaryDict
+from .resource_target_definition import ResourceTargetDefinition, ResourceTargetDefinitionDict
+from .resource_to_import import ResourceToImport, ResourceToImportDict
+from .rollback_configuration import RollbackConfiguration, RollbackConfigurationDict
+from .rollback_stack_input import RollbackStackInput, RollbackStackInputDict
+from .rollback_stack_output import RollbackStackOutput, RollbackStackOutputDict
+from .rollback_trigger import RollbackTrigger, RollbackTriggerDict
+from .scan_filter import ScanFilter, ScanFilterDict
+from .scanned_resource import ScannedResource, ScannedResourceDict
+from .scanned_resource_identifier import ScannedResourceIdentifier, ScannedResourceIdentifierDict
+from .set_stack_policy_input import SetStackPolicyInput, SetStackPolicyInputDict
+from .set_type_configuration_input import SetTypeConfigurationInput, SetTypeConfigurationInputDict
+from .set_type_configuration_output import SetTypeConfigurationOutput, SetTypeConfigurationOutputDict
+from .set_type_default_version_input import SetTypeDefaultVersionInput, SetTypeDefaultVersionInputDict
+from .signal_resource_input import SignalResourceInput, SignalResourceInputDict
+from .stack import Stack, StackDict
+from .stack_definition import StackDefinition, StackDefinitionDict
+from .stack_drift_information import StackDriftInformation, StackDriftInformationDict
+from .stack_drift_information_summary import StackDriftInformationSummary, StackDriftInformationSummaryDict
+from .stack_event import StackEvent, StackEventDict
+from .stack_instance import StackInstance, StackInstanceDict
+from .stack_instance_comprehensive_status import StackInstanceComprehensiveStatus, StackInstanceComprehensiveStatusDict
+from .stack_instance_filter import StackInstanceFilter, StackInstanceFilterDict
+from .stack_instance_not_found_exception import StackInstanceNotFoundException, StackInstanceNotFoundExceptionDict
+from .stack_instance_not_found_exception_error import (
+    StackInstanceNotFoundExceptionError,
+    StackInstanceNotFoundExceptionErrorDict,
+)
+from .stack_instance_resource_drifts_summary import (
+    StackInstanceResourceDriftsSummary,
+    StackInstanceResourceDriftsSummaryDict,
+)
+from .stack_instance_summary import StackInstanceSummary, StackInstanceSummaryDict
+from .stack_not_found_exception import StackNotFoundException, StackNotFoundExceptionDict
+from .stack_not_found_exception_error import StackNotFoundExceptionError, StackNotFoundExceptionErrorDict
+from .stack_refactor_action import StackRefactorAction, StackRefactorActionDict
+from .stack_refactor_not_found_exception import StackRefactorNotFoundException, StackRefactorNotFoundExceptionDict
+from .stack_refactor_not_found_exception_error import (
+    StackRefactorNotFoundExceptionError,
+    StackRefactorNotFoundExceptionErrorDict,
+)
+from .stack_refactor_summary import StackRefactorSummary, StackRefactorSummaryDict
+from .stack_resource import StackResource, StackResourceDict
+from .stack_resource_detail import StackResourceDetail, StackResourceDetailDict
+from .stack_resource_drift import StackResourceDrift, StackResourceDriftDict
+from .stack_resource_drift_information import StackResourceDriftInformation, StackResourceDriftInformationDict
+from .stack_resource_drift_information_summary import (
+    StackResourceDriftInformationSummary,
+    StackResourceDriftInformationSummaryDict,
+)
+from .stack_resource_summary import StackResourceSummary, StackResourceSummaryDict
+from .stack_set import StackSet, StackSetDict
+from .stack_set_auto_deployment_target_summary import (
+    StackSetAutoDeploymentTargetSummary,
+    StackSetAutoDeploymentTargetSummaryDict,
+)
+from .stack_set_drift_detection_details import StackSetDriftDetectionDetails, StackSetDriftDetectionDetailsDict
+from .stack_set_not_found_exception import StackSetNotFoundException, StackSetNotFoundExceptionDict
+from .stack_set_not_found_exception_error import StackSetNotFoundExceptionError, StackSetNotFoundExceptionErrorDict
+from .stack_set_operation import StackSetOperation, StackSetOperationDict
+from .stack_set_operation_preferences import StackSetOperationPreferences, StackSetOperationPreferencesDict
+from .stack_set_operation_result_summary import StackSetOperationResultSummary, StackSetOperationResultSummaryDict
+from .stack_set_operation_status_details import StackSetOperationStatusDetails, StackSetOperationStatusDetailsDict
+from .stack_set_operation_summary import StackSetOperationSummary, StackSetOperationSummaryDict
+from .stack_set_summary import StackSetSummary, StackSetSummaryDict
+from .stack_summary import StackSummary, StackSummaryDict
+from .start_resource_scan_input import StartResourceScanInput, StartResourceScanInputDict
+from .start_resource_scan_output import StartResourceScanOutput, StartResourceScanOutputDict
+from .stop_stack_set_operation_input import StopStackSetOperationInput, StopStackSetOperationInputDict
+from .tag_model import TagModel, TagModelDict
+from .template_configuration import TemplateConfiguration, TemplateConfigurationDict
+from .template_parameter import TemplateParameter, TemplateParameterDict
+from .template_progress import TemplateProgress, TemplateProgressDict
+from .template_summary import TemplateSummary, TemplateSummaryDict
+from .template_summary_config import TemplateSummaryConfig, TemplateSummaryConfigDict
+from .test_type_input import TestTypeInput, TestTypeInputDict
+from .test_type_output import TestTypeOutput, TestTypeOutputDict
+from .token_already_exists_exception import TokenAlreadyExistsException, TokenAlreadyExistsExceptionDict
+from .token_already_exists_exception_error import TokenAlreadyExistsExceptionError, TokenAlreadyExistsExceptionErrorDict
+from .type_configuration_details import TypeConfigurationDetails, TypeConfigurationDetailsDict
+from .type_configuration_identifier import TypeConfigurationIdentifier, TypeConfigurationIdentifierDict
+from .type_configuration_not_found_exception import (
+    TypeConfigurationNotFoundException,
+    TypeConfigurationNotFoundExceptionDict,
+)
+from .type_configuration_not_found_exception_error import (
+    TypeConfigurationNotFoundExceptionError,
+    TypeConfigurationNotFoundExceptionErrorDict,
+)
+from .type_filters import TypeFilters, TypeFiltersDict
+from .type_not_found_exception import TypeNotFoundException, TypeNotFoundExceptionDict
+from .type_not_found_exception_error import TypeNotFoundExceptionError, TypeNotFoundExceptionErrorDict
+from .type_summary import TypeSummary, TypeSummaryDict
+from .type_version_summary import TypeVersionSummary, TypeVersionSummaryDict
+from .update_generated_template_input import UpdateGeneratedTemplateInput, UpdateGeneratedTemplateInputDict
+from .update_generated_template_output import UpdateGeneratedTemplateOutput, UpdateGeneratedTemplateOutputDict
+from .update_stack_input import UpdateStackInput, UpdateStackInputDict
+from .update_stack_instances_input import UpdateStackInstancesInput, UpdateStackInstancesInputDict
+from .update_stack_instances_output import UpdateStackInstancesOutput, UpdateStackInstancesOutputDict
+from .update_stack_output import UpdateStackOutput, UpdateStackOutputDict
+from .update_stack_set_input import UpdateStackSetInput, UpdateStackSetInputDict
+from .update_stack_set_output import UpdateStackSetOutput, UpdateStackSetOutputDict
+from .update_termination_protection_input import UpdateTerminationProtectionInput, UpdateTerminationProtectionInputDict
+from .update_termination_protection_output import (
+    UpdateTerminationProtectionOutput,
+    UpdateTerminationProtectionOutputDict,
+)
+from .validate_template_input import ValidateTemplateInput, ValidateTemplateInputDict
+from .validate_template_output import ValidateTemplateOutput, ValidateTemplateOutputDict
+from .warning_detail import WarningDetail, WarningDetailDict
+from .warning_property import WarningProperty, WarningPropertyDict
+from .warnings import Warnings, WarningsDict
+
+__all__ = [
+    "enums",
+    "AccountGateResult",
+    "AccountGateResultDict",
+    "AccountLimit",
+    "AccountLimitDict",
+    "ActionActivateOrganizationsAccessRequest",
+    "ActionActivateOrganizationsAccessRequestDict",
+    "ActionActivateTypeRequest",
+    "ActionActivateTypeRequestDict",
+    "ActionBatchDescribeTypeConfigurationsRequest",
+    "ActionBatchDescribeTypeConfigurationsRequestDict",
+    "ActionCancelUpdateStackRequest",
+    "ActionCancelUpdateStackRequestDict",
+    "ActionContinueUpdateRollbackRequest",
+    "ActionContinueUpdateRollbackRequestDict",
+    "ActionCreateChangeSetRequest",
+    "ActionCreateChangeSetRequestDict",
+    "ActionCreateGeneratedTemplateRequest",
+    "ActionCreateGeneratedTemplateRequestDict",
+    "ActionCreateStackInstancesRequest",
+    "ActionCreateStackInstancesRequestDict",
+    "ActionCreateStackRefactorRequest",
+    "ActionCreateStackRefactorRequestDict",
+    "ActionCreateStackRequest",
+    "ActionCreateStackRequestDict",
+    "ActionCreateStackSetRequest",
+    "ActionCreateStackSetRequestDict",
+    "ActionDeactivateOrganizationsAccessRequest",
+    "ActionDeactivateOrganizationsAccessRequestDict",
+    "ActionDeactivateTypeRequest",
+    "ActionDeactivateTypeRequestDict",
+    "ActionDeleteChangeSetRequest",
+    "ActionDeleteChangeSetRequestDict",
+    "ActionDeleteGeneratedTemplateRequest",
+    "ActionDeleteGeneratedTemplateRequestDict",
+    "ActionDeleteStackInstancesRequest",
+    "ActionDeleteStackInstancesRequestDict",
+    "ActionDeleteStackRequest",
+    "ActionDeleteStackRequestDict",
+    "ActionDeleteStackSetRequest",
+    "ActionDeleteStackSetRequestDict",
+    "ActionDeregisterTypeRequest",
+    "ActionDeregisterTypeRequestDict",
+    "ActionDescribeAccountLimitsRequest",
+    "ActionDescribeAccountLimitsRequestDict",
+    "ActionDescribeChangeSetHooksRequest",
+    "ActionDescribeChangeSetHooksRequestDict",
+    "ActionDescribeChangeSetRequest",
+    "ActionDescribeChangeSetRequestDict",
+    "ActionDescribeEventsRequest",
+    "ActionDescribeEventsRequestDict",
+    "ActionDescribeGeneratedTemplateRequest",
+    "ActionDescribeGeneratedTemplateRequestDict",
+    "ActionDescribeOrganizationsAccessRequest",
+    "ActionDescribeOrganizationsAccessRequestDict",
+    "ActionDescribePublisherRequest",
+    "ActionDescribePublisherRequestDict",
+    "ActionDescribeResourceScanRequest",
+    "ActionDescribeResourceScanRequestDict",
+    "ActionDescribeStackDriftDetectionStatusRequest",
+    "ActionDescribeStackDriftDetectionStatusRequestDict",
+    "ActionDescribeStackEventsRequest",
+    "ActionDescribeStackEventsRequestDict",
+    "ActionDescribeStackInstanceRequest",
+    "ActionDescribeStackInstanceRequestDict",
+    "ActionDescribeStackRefactorRequest",
+    "ActionDescribeStackRefactorRequestDict",
+    "ActionDescribeStackResourceDriftsRequest",
+    "ActionDescribeStackResourceDriftsRequestDict",
+    "ActionDescribeStackResourceRequest",
+    "ActionDescribeStackResourceRequestDict",
+    "ActionDescribeStackResourcesRequest",
+    "ActionDescribeStackResourcesRequestDict",
+    "ActionDescribeStackSetOperationRequest",
+    "ActionDescribeStackSetOperationRequestDict",
+    "ActionDescribeStackSetRequest",
+    "ActionDescribeStackSetRequestDict",
+    "ActionDescribeStacksRequest",
+    "ActionDescribeStacksRequestDict",
+    "ActionDescribeTypeRegistrationRequest",
+    "ActionDescribeTypeRegistrationRequestDict",
+    "ActionDescribeTypeRequest",
+    "ActionDescribeTypeRequestDict",
+    "ActionDetectStackDriftRequest",
+    "ActionDetectStackDriftRequestDict",
+    "ActionDetectStackResourceDriftRequest",
+    "ActionDetectStackResourceDriftRequestDict",
+    "ActionDetectStackSetDriftRequest",
+    "ActionDetectStackSetDriftRequestDict",
+    "ActionEstimateTemplateCostRequest",
+    "ActionEstimateTemplateCostRequestDict",
+    "ActionExecuteChangeSetRequest",
+    "ActionExecuteChangeSetRequestDict",
+    "ActionExecuteStackRefactorRequest",
+    "ActionExecuteStackRefactorRequestDict",
+    "ActionGetGeneratedTemplateRequest",
+    "ActionGetGeneratedTemplateRequestDict",
+    "ActionGetHookResultRequest",
+    "ActionGetHookResultRequestDict",
+    "ActionGetStackPolicyRequest",
+    "ActionGetStackPolicyRequestDict",
+    "ActionGetTemplateRequest",
+    "ActionGetTemplateRequestDict",
+    "ActionGetTemplateSummaryRequest",
+    "ActionGetTemplateSummaryRequestDict",
+    "ActionImportStacksToStackSetRequest",
+    "ActionImportStacksToStackSetRequestDict",
+    "ActionListChangeSetsRequest",
+    "ActionListChangeSetsRequestDict",
+    "ActionListExportsRequest",
+    "ActionListExportsRequestDict",
+    "ActionListGeneratedTemplatesRequest",
+    "ActionListGeneratedTemplatesRequestDict",
+    "ActionListHookResultsRequest",
+    "ActionListHookResultsRequestDict",
+    "ActionListImportsRequest",
+    "ActionListImportsRequestDict",
+    "ActionListResourceScanRelatedResourcesRequest",
+    "ActionListResourceScanRelatedResourcesRequestDict",
+    "ActionListResourceScanResourcesRequest",
+    "ActionListResourceScanResourcesRequestDict",
+    "ActionListResourceScansRequest",
+    "ActionListResourceScansRequestDict",
+    "ActionListStackInstanceResourceDriftsRequest",
+    "ActionListStackInstanceResourceDriftsRequestDict",
+    "ActionListStackInstancesRequest",
+    "ActionListStackInstancesRequestDict",
+    "ActionListStackRefactorActionsRequest",
+    "ActionListStackRefactorActionsRequestDict",
+    "ActionListStackRefactorsRequest",
+    "ActionListStackRefactorsRequestDict",
+    "ActionListStackResourcesRequest",
+    "ActionListStackResourcesRequestDict",
+    "ActionListStackSetAutoDeploymentTargetsRequest",
+    "ActionListStackSetAutoDeploymentTargetsRequestDict",
+    "ActionListStackSetOperationResultsRequest",
+    "ActionListStackSetOperationResultsRequestDict",
+    "ActionListStackSetOperationsRequest",
+    "ActionListStackSetOperationsRequestDict",
+    "ActionListStackSetsRequest",
+    "ActionListStackSetsRequestDict",
+    "ActionListStacksRequest",
+    "ActionListStacksRequestDict",
+    "ActionListTypeRegistrationsRequest",
+    "ActionListTypeRegistrationsRequestDict",
+    "ActionListTypeVersionsRequest",
+    "ActionListTypeVersionsRequestDict",
+    "ActionListTypesRequest",
+    "ActionListTypesRequestDict",
+    "ActionPublishTypeRequest",
+    "ActionPublishTypeRequestDict",
+    "ActionRecordHandlerProgressRequest",
+    "ActionRecordHandlerProgressRequestDict",
+    "ActionRegisterPublisherRequest",
+    "ActionRegisterPublisherRequestDict",
+    "ActionRegisterTypeRequest",
+    "ActionRegisterTypeRequestDict",
+    "ActionRollbackStackRequest",
+    "ActionRollbackStackRequestDict",
+    "ActionSetStackPolicyRequest",
+    "ActionSetStackPolicyRequestDict",
+    "ActionSetTypeConfigurationRequest",
+    "ActionSetTypeConfigurationRequestDict",
+    "ActionSetTypeDefaultVersionRequest",
+    "ActionSetTypeDefaultVersionRequestDict",
+    "ActionSignalResourceRequest",
+    "ActionSignalResourceRequestDict",
+    "ActionStartResourceScanRequest",
+    "ActionStartResourceScanRequestDict",
+    "ActionStopStackSetOperationRequest",
+    "ActionStopStackSetOperationRequestDict",
+    "ActionTestTypeRequest",
+    "ActionTestTypeRequestDict",
+    "ActionUpdateGeneratedTemplateRequest",
+    "ActionUpdateGeneratedTemplateRequestDict",
+    "ActionUpdateStackInstancesRequest",
+    "ActionUpdateStackInstancesRequestDict",
+    "ActionUpdateStackRequest",
+    "ActionUpdateStackRequestDict",
+    "ActionUpdateStackSetRequest",
+    "ActionUpdateStackSetRequestDict",
+    "ActionUpdateTerminationProtectionRequest",
+    "ActionUpdateTerminationProtectionRequestDict",
+    "ActionValidateTemplateRequest",
+    "ActionValidateTemplateRequestDict",
+    "ActivateTypeInput",
+    "ActivateTypeInputDict",
+    "ActivateTypeOutput",
+    "ActivateTypeOutputDict",
+    "AlreadyExistsException",
+    "AlreadyExistsExceptionDict",
+    "AlreadyExistsExceptionError",
+    "AlreadyExistsExceptionErrorDict",
+    "Annotation",
+    "AnnotationDict",
+    "AutoDeployment",
+    "AutoDeploymentDict",
+    "BatchDescribeTypeConfigurationsError",
+    "BatchDescribeTypeConfigurationsErrorDict",
+    "BatchDescribeTypeConfigurationsInput",
+    "BatchDescribeTypeConfigurationsInputDict",
+    "BatchDescribeTypeConfigurationsOutput",
+    "BatchDescribeTypeConfigurationsOutputDict",
+    "CancelUpdateStackInput",
+    "CancelUpdateStackInputDict",
+    "CfnRegistryException",
+    "CfnRegistryExceptionDict",
+    "CfnRegistryExceptionError",
+    "CfnRegistryExceptionErrorDict",
+    "Change",
+    "ChangeDict",
+    "ChangeSetHook",
+    "ChangeSetHookDict",
+    "ChangeSetHookResourceTargetDetails",
+    "ChangeSetHookResourceTargetDetailsDict",
+    "ChangeSetHookTargetDetails",
+    "ChangeSetHookTargetDetailsDict",
+    "ChangeSetNotFoundException",
+    "ChangeSetNotFoundExceptionDict",
+    "ChangeSetNotFoundExceptionError",
+    "ChangeSetNotFoundExceptionErrorDict",
+    "ChangeSetSummary",
+    "ChangeSetSummaryDict",
+    "ConcurrentResourcesLimitExceededException",
+    "ConcurrentResourcesLimitExceededExceptionDict",
+    "ConcurrentResourcesLimitExceededExceptionError",
+    "ConcurrentResourcesLimitExceededExceptionErrorDict",
+    "ContinueUpdateRollbackInput",
+    "ContinueUpdateRollbackInputDict",
+    "CreateChangeSetInput",
+    "CreateChangeSetInputDict",
+    "CreateChangeSetOutput",
+    "CreateChangeSetOutputDict",
+    "CreateGeneratedTemplateInput",
+    "CreateGeneratedTemplateInputDict",
+    "CreateGeneratedTemplateOutput",
+    "CreateGeneratedTemplateOutputDict",
+    "CreateStackInput",
+    "CreateStackInputDict",
+    "CreateStackInstancesInput",
+    "CreateStackInstancesInputDict",
+    "CreateStackInstancesOutput",
+    "CreateStackInstancesOutputDict",
+    "CreateStackOutput",
+    "CreateStackOutputDict",
+    "CreateStackRefactorInput",
+    "CreateStackRefactorInputDict",
+    "CreateStackRefactorOutput",
+    "CreateStackRefactorOutputDict",
+    "CreateStackSetInput",
+    "CreateStackSetInputDict",
+    "CreateStackSetOutput",
+    "CreateStackSetOutputDict",
+    "CreatedButModifiedException",
+    "CreatedButModifiedExceptionDict",
+    "CreatedButModifiedExceptionError",
+    "CreatedButModifiedExceptionErrorDict",
+    "DeactivateTypeInput",
+    "DeactivateTypeInputDict",
+    "DeleteChangeSetInput",
+    "DeleteChangeSetInputDict",
+    "DeleteGeneratedTemplateInput",
+    "DeleteGeneratedTemplateInputDict",
+    "DeleteStackInput",
+    "DeleteStackInputDict",
+    "DeleteStackInstancesInput",
+    "DeleteStackInstancesInputDict",
+    "DeleteStackInstancesOutput",
+    "DeleteStackInstancesOutputDict",
+    "DeleteStackSetInput",
+    "DeleteStackSetInputDict",
+    "DeploymentConfig",
+    "DeploymentConfigDict",
+    "DeploymentTargets",
+    "DeploymentTargetsDict",
+    "DeregisterTypeInput",
+    "DeregisterTypeInputDict",
+    "DescribeAccountLimitsInput",
+    "DescribeAccountLimitsInputDict",
+    "DescribeAccountLimitsOutput",
+    "DescribeAccountLimitsOutputDict",
+    "DescribeChangeSetHooksInput",
+    "DescribeChangeSetHooksInputDict",
+    "DescribeChangeSetHooksOutput",
+    "DescribeChangeSetHooksOutputDict",
+    "DescribeChangeSetInput",
+    "DescribeChangeSetInputDict",
+    "DescribeChangeSetOutput",
+    "DescribeChangeSetOutputDict",
+    "DescribeEventsInput",
+    "DescribeEventsInputDict",
+    "DescribeEventsOutput",
+    "DescribeEventsOutputDict",
+    "DescribeGeneratedTemplateInput",
+    "DescribeGeneratedTemplateInputDict",
+    "DescribeGeneratedTemplateOutput",
+    "DescribeGeneratedTemplateOutputDict",
+    "DescribeOrganizationsAccessInput",
+    "DescribeOrganizationsAccessInputDict",
+    "DescribeOrganizationsAccessOutput",
+    "DescribeOrganizationsAccessOutputDict",
+    "DescribePublisherInput",
+    "DescribePublisherInputDict",
+    "DescribePublisherOutput",
+    "DescribePublisherOutputDict",
+    "DescribeResourceScanInput",
+    "DescribeResourceScanInputDict",
+    "DescribeResourceScanOutput",
+    "DescribeResourceScanOutputDict",
+    "DescribeStackDriftDetectionStatusInput",
+    "DescribeStackDriftDetectionStatusInputDict",
+    "DescribeStackDriftDetectionStatusOutput",
+    "DescribeStackDriftDetectionStatusOutputDict",
+    "DescribeStackEventsInput",
+    "DescribeStackEventsInputDict",
+    "DescribeStackEventsOutput",
+    "DescribeStackEventsOutputDict",
+    "DescribeStackInstanceInput",
+    "DescribeStackInstanceInputDict",
+    "DescribeStackInstanceOutput",
+    "DescribeStackInstanceOutputDict",
+    "DescribeStackRefactorInput",
+    "DescribeStackRefactorInputDict",
+    "DescribeStackRefactorOutput",
+    "DescribeStackRefactorOutputDict",
+    "DescribeStackResourceDriftsInput",
+    "DescribeStackResourceDriftsInputDict",
+    "DescribeStackResourceDriftsOutput",
+    "DescribeStackResourceDriftsOutputDict",
+    "DescribeStackResourceInput",
+    "DescribeStackResourceInputDict",
+    "DescribeStackResourceOutput",
+    "DescribeStackResourceOutputDict",
+    "DescribeStackResourcesInput",
+    "DescribeStackResourcesInputDict",
+    "DescribeStackResourcesOutput",
+    "DescribeStackResourcesOutputDict",
+    "DescribeStackSetInput",
+    "DescribeStackSetInputDict",
+    "DescribeStackSetOperationInput",
+    "DescribeStackSetOperationInputDict",
+    "DescribeStackSetOperationOutput",
+    "DescribeStackSetOperationOutputDict",
+    "DescribeStackSetOutput",
+    "DescribeStackSetOutputDict",
+    "DescribeStacksInput",
+    "DescribeStacksInputDict",
+    "DescribeStacksOutput",
+    "DescribeStacksOutputDict",
+    "DescribeTypeInput",
+    "DescribeTypeInputDict",
+    "DescribeTypeOutput",
+    "DescribeTypeOutputDict",
+    "DescribeTypeRegistrationInput",
+    "DescribeTypeRegistrationInputDict",
+    "DescribeTypeRegistrationOutput",
+    "DescribeTypeRegistrationOutputDict",
+    "DetectStackDriftInput",
+    "DetectStackDriftInputDict",
+    "DetectStackDriftOutput",
+    "DetectStackDriftOutputDict",
+    "DetectStackResourceDriftInput",
+    "DetectStackResourceDriftInputDict",
+    "DetectStackResourceDriftOutput",
+    "DetectStackResourceDriftOutputDict",
+    "DetectStackSetDriftInput",
+    "DetectStackSetDriftInputDict",
+    "DetectStackSetDriftOutput",
+    "DetectStackSetDriftOutputDict",
+    "EstimateTemplateCostInput",
+    "EstimateTemplateCostInputDict",
+    "EstimateTemplateCostOutput",
+    "EstimateTemplateCostOutputDict",
+    "EventFilter",
+    "EventFilterDict",
+    "ExecuteChangeSetInput",
+    "ExecuteChangeSetInputDict",
+    "ExecuteStackRefactorInput",
+    "ExecuteStackRefactorInputDict",
+    "Export",
+    "ExportDict",
+    "GeneratedTemplateNotFoundException",
+    "GeneratedTemplateNotFoundExceptionDict",
+    "GeneratedTemplateNotFoundExceptionError",
+    "GeneratedTemplateNotFoundExceptionErrorDict",
+    "GetGeneratedTemplateInput",
+    "GetGeneratedTemplateInputDict",
+    "GetGeneratedTemplateOutput",
+    "GetGeneratedTemplateOutputDict",
+    "GetHookResultInput",
+    "GetHookResultInputDict",
+    "GetHookResultOutput",
+    "GetHookResultOutputDict",
+    "GetStackPolicyInput",
+    "GetStackPolicyInputDict",
+    "GetStackPolicyOutput",
+    "GetStackPolicyOutputDict",
+    "GetTemplateInput",
+    "GetTemplateInputDict",
+    "GetTemplateOutput",
+    "GetTemplateOutputDict",
+    "GetTemplateSummaryInput",
+    "GetTemplateSummaryInputDict",
+    "GetTemplateSummaryOutput",
+    "GetTemplateSummaryOutputDict",
+    "HookResultNotFoundException",
+    "HookResultNotFoundExceptionDict",
+    "HookResultNotFoundExceptionError",
+    "HookResultNotFoundExceptionErrorDict",
+    "HookResultSummary",
+    "HookResultSummaryDict",
+    "HookTarget",
+    "HookTargetDict",
+    "ImportStacksToStackSetInput",
+    "ImportStacksToStackSetInputDict",
+    "ImportStacksToStackSetOutput",
+    "ImportStacksToStackSetOutputDict",
+    "InsufficientCapabilitiesException",
+    "InsufficientCapabilitiesExceptionDict",
+    "InsufficientCapabilitiesExceptionError",
+    "InsufficientCapabilitiesExceptionErrorDict",
+    "InvalidChangeSetStatusException",
+    "InvalidChangeSetStatusExceptionDict",
+    "InvalidChangeSetStatusExceptionError",
+    "InvalidChangeSetStatusExceptionErrorDict",
+    "InvalidOperationException",
+    "InvalidOperationExceptionDict",
+    "InvalidOperationExceptionError",
+    "InvalidOperationExceptionErrorDict",
+    "InvalidStateTransitionException",
+    "InvalidStateTransitionExceptionDict",
+    "InvalidStateTransitionExceptionError",
+    "InvalidStateTransitionExceptionErrorDict",
+    "LimitExceededException",
+    "LimitExceededExceptionDict",
+    "LimitExceededExceptionError",
+    "LimitExceededExceptionErrorDict",
+    "ListChangeSetsInput",
+    "ListChangeSetsInputDict",
+    "ListChangeSetsOutput",
+    "ListChangeSetsOutputDict",
+    "ListExportsInput",
+    "ListExportsInputDict",
+    "ListExportsOutput",
+    "ListExportsOutputDict",
+    "ListGeneratedTemplatesInput",
+    "ListGeneratedTemplatesInputDict",
+    "ListGeneratedTemplatesOutput",
+    "ListGeneratedTemplatesOutputDict",
+    "ListHookResultsInput",
+    "ListHookResultsInputDict",
+    "ListHookResultsOutput",
+    "ListHookResultsOutputDict",
+    "ListImportsInput",
+    "ListImportsInputDict",
+    "ListImportsOutput",
+    "ListImportsOutputDict",
+    "ListResourceScanRelatedResourcesInput",
+    "ListResourceScanRelatedResourcesInputDict",
+    "ListResourceScanRelatedResourcesOutput",
+    "ListResourceScanRelatedResourcesOutputDict",
+    "ListResourceScanResourcesInput",
+    "ListResourceScanResourcesInputDict",
+    "ListResourceScanResourcesOutput",
+    "ListResourceScanResourcesOutputDict",
+    "ListResourceScansInput",
+    "ListResourceScansInputDict",
+    "ListResourceScansOutput",
+    "ListResourceScansOutputDict",
+    "ListStackInstanceResourceDriftsInput",
+    "ListStackInstanceResourceDriftsInputDict",
+    "ListStackInstanceResourceDriftsOutput",
+    "ListStackInstanceResourceDriftsOutputDict",
+    "ListStackInstancesInput",
+    "ListStackInstancesInputDict",
+    "ListStackInstancesOutput",
+    "ListStackInstancesOutputDict",
+    "ListStackRefactorActionsInput",
+    "ListStackRefactorActionsInputDict",
+    "ListStackRefactorActionsOutput",
+    "ListStackRefactorActionsOutputDict",
+    "ListStackRefactorsInput",
+    "ListStackRefactorsInputDict",
+    "ListStackRefactorsOutput",
+    "ListStackRefactorsOutputDict",
+    "ListStackResourcesInput",
+    "ListStackResourcesInputDict",
+    "ListStackResourcesOutput",
+    "ListStackResourcesOutputDict",
+    "ListStackSetAutoDeploymentTargetsInput",
+    "ListStackSetAutoDeploymentTargetsInputDict",
+    "ListStackSetAutoDeploymentTargetsOutput",
+    "ListStackSetAutoDeploymentTargetsOutputDict",
+    "ListStackSetOperationResultsInput",
+    "ListStackSetOperationResultsInputDict",
+    "ListStackSetOperationResultsOutput",
+    "ListStackSetOperationResultsOutputDict",
+    "ListStackSetOperationsInput",
+    "ListStackSetOperationsInputDict",
+    "ListStackSetOperationsOutput",
+    "ListStackSetOperationsOutputDict",
+    "ListStackSetsInput",
+    "ListStackSetsInputDict",
+    "ListStackSetsOutput",
+    "ListStackSetsOutputDict",
+    "ListStacksInput",
+    "ListStacksInputDict",
+    "ListStacksOutput",
+    "ListStacksOutputDict",
+    "ListTypeRegistrationsInput",
+    "ListTypeRegistrationsInputDict",
+    "ListTypeRegistrationsOutput",
+    "ListTypeRegistrationsOutputDict",
+    "ListTypeVersionsInput",
+    "ListTypeVersionsInputDict",
+    "ListTypeVersionsOutput",
+    "ListTypeVersionsOutputDict",
+    "ListTypesInput",
+    "ListTypesInputDict",
+    "ListTypesOutput",
+    "ListTypesOutputDict",
+    "LiveResourceDrift",
+    "LiveResourceDriftDict",
+    "LoggingConfig",
+    "LoggingConfigDict",
+    "ManagedExecution",
+    "ManagedExecutionDict",
+    "ModuleInfo",
+    "ModuleInfoDict",
+    "OperationEntry",
+    "OperationEntryDict",
+    "OperationEvent",
+    "OperationEventDict",
+    "OperationIdAlreadyExistsException",
+    "OperationIdAlreadyExistsExceptionDict",
+    "OperationIdAlreadyExistsExceptionError",
+    "OperationIdAlreadyExistsExceptionErrorDict",
+    "OperationInProgressException",
+    "OperationInProgressExceptionDict",
+    "OperationInProgressExceptionError",
+    "OperationInProgressExceptionErrorDict",
+    "OperationNotFoundException",
+    "OperationNotFoundExceptionDict",
+    "OperationNotFoundExceptionError",
+    "OperationNotFoundExceptionErrorDict",
+    "OperationResultFilter",
+    "OperationResultFilterDict",
+    "Output",
+    "OutputDict",
+    "Parameter",
+    "ParameterConstraints",
+    "ParameterConstraintsDict",
+    "ParameterDeclaration",
+    "ParameterDeclarationDict",
+    "ParameterDict",
+    "PhysicalResourceIdContextKeyValuePair",
+    "PhysicalResourceIdContextKeyValuePairDict",
+    "PropertyDifference",
+    "PropertyDifferenceDict",
+    "PublishTypeInput",
+    "PublishTypeInputDict",
+    "PublishTypeOutput",
+    "PublishTypeOutputDict",
+    "RecordHandlerProgressInput",
+    "RecordHandlerProgressInputDict",
+    "RegisterPublisherInput",
+    "RegisterPublisherInputDict",
+    "RegisterPublisherOutput",
+    "RegisterPublisherOutputDict",
+    "RegisterTypeInput",
+    "RegisterTypeInputDict",
+    "RegisterTypeOutput",
+    "RegisterTypeOutputDict",
+    "RequiredActivatedType",
+    "RequiredActivatedTypeDict",
+    "ResourceChange",
+    "ResourceChangeDetail",
+    "ResourceChangeDetailDict",
+    "ResourceChangeDict",
+    "ResourceDefinition",
+    "ResourceDefinitionDict",
+    "ResourceDetail",
+    "ResourceDetailDict",
+    "ResourceDriftIgnoredAttribute",
+    "ResourceDriftIgnoredAttributeDict",
+    "ResourceIdentifierSummary",
+    "ResourceIdentifierSummaryDict",
+    "ResourceLocation",
+    "ResourceLocationDict",
+    "ResourceMapping",
+    "ResourceMappingAwsCloudFormationStackRefactorApi",
+    "ResourceMappingAwsCloudFormationStackRefactorApiDict",
+    "ResourceMappingDict",
+    "ResourceScanInProgressException",
+    "ResourceScanInProgressExceptionDict",
+    "ResourceScanInProgressExceptionError",
+    "ResourceScanInProgressExceptionErrorDict",
+    "ResourceScanNotFoundException",
+    "ResourceScanNotFoundExceptionDict",
+    "ResourceScanNotFoundExceptionError",
+    "ResourceScanNotFoundExceptionErrorDict",
+    "ResourceScanSummary",
+    "ResourceScanSummaryDict",
+    "ResourceTargetDefinition",
+    "ResourceTargetDefinitionDict",
+    "ResourceToImport",
+    "ResourceToImportDict",
+    "RollbackConfiguration",
+    "RollbackConfigurationDict",
+    "RollbackStackInput",
+    "RollbackStackInputDict",
+    "RollbackStackOutput",
+    "RollbackStackOutputDict",
+    "RollbackTrigger",
+    "RollbackTriggerDict",
+    "ScanFilter",
+    "ScanFilterDict",
+    "ScannedResource",
+    "ScannedResourceDict",
+    "ScannedResourceIdentifier",
+    "ScannedResourceIdentifierDict",
+    "SetStackPolicyInput",
+    "SetStackPolicyInputDict",
+    "SetTypeConfigurationInput",
+    "SetTypeConfigurationInputDict",
+    "SetTypeConfigurationOutput",
+    "SetTypeConfigurationOutputDict",
+    "SetTypeDefaultVersionInput",
+    "SetTypeDefaultVersionInputDict",
+    "SignalResourceInput",
+    "SignalResourceInputDict",
+    "Stack",
+    "StackDefinition",
+    "StackDefinitionDict",
+    "StackDict",
+    "StackDriftInformation",
+    "StackDriftInformationDict",
+    "StackDriftInformationSummary",
+    "StackDriftInformationSummaryDict",
+    "StackEvent",
+    "StackEventDict",
+    "StackInstance",
+    "StackInstanceComprehensiveStatus",
+    "StackInstanceComprehensiveStatusDict",
+    "StackInstanceDict",
+    "StackInstanceFilter",
+    "StackInstanceFilterDict",
+    "StackInstanceNotFoundException",
+    "StackInstanceNotFoundExceptionDict",
+    "StackInstanceNotFoundExceptionError",
+    "StackInstanceNotFoundExceptionErrorDict",
+    "StackInstanceResourceDriftsSummary",
+    "StackInstanceResourceDriftsSummaryDict",
+    "StackInstanceSummary",
+    "StackInstanceSummaryDict",
+    "StackNotFoundException",
+    "StackNotFoundExceptionDict",
+    "StackNotFoundExceptionError",
+    "StackNotFoundExceptionErrorDict",
+    "StackRefactorAction",
+    "StackRefactorActionDict",
+    "StackRefactorNotFoundException",
+    "StackRefactorNotFoundExceptionDict",
+    "StackRefactorNotFoundExceptionError",
+    "StackRefactorNotFoundExceptionErrorDict",
+    "StackRefactorSummary",
+    "StackRefactorSummaryDict",
+    "StackResource",
+    "StackResourceDetail",
+    "StackResourceDetailDict",
+    "StackResourceDict",
+    "StackResourceDrift",
+    "StackResourceDriftDict",
+    "StackResourceDriftInformation",
+    "StackResourceDriftInformationDict",
+    "StackResourceDriftInformationSummary",
+    "StackResourceDriftInformationSummaryDict",
+    "StackResourceSummary",
+    "StackResourceSummaryDict",
+    "StackSet",
+    "StackSetAutoDeploymentTargetSummary",
+    "StackSetAutoDeploymentTargetSummaryDict",
+    "StackSetDict",
+    "StackSetDriftDetectionDetails",
+    "StackSetDriftDetectionDetailsDict",
+    "StackSetNotFoundException",
+    "StackSetNotFoundExceptionDict",
+    "StackSetNotFoundExceptionError",
+    "StackSetNotFoundExceptionErrorDict",
+    "StackSetOperation",
+    "StackSetOperationDict",
+    "StackSetOperationPreferences",
+    "StackSetOperationPreferencesDict",
+    "StackSetOperationResultSummary",
+    "StackSetOperationResultSummaryDict",
+    "StackSetOperationStatusDetails",
+    "StackSetOperationStatusDetailsDict",
+    "StackSetOperationSummary",
+    "StackSetOperationSummaryDict",
+    "StackSetSummary",
+    "StackSetSummaryDict",
+    "StackSummary",
+    "StackSummaryDict",
+    "StartResourceScanInput",
+    "StartResourceScanInputDict",
+    "StartResourceScanOutput",
+    "StartResourceScanOutputDict",
+    "StopStackSetOperationInput",
+    "StopStackSetOperationInputDict",
+    "TagModel",
+    "TagModelDict",
+    "TemplateConfiguration",
+    "TemplateConfigurationDict",
+    "TemplateParameter",
+    "TemplateParameterDict",
+    "TemplateProgress",
+    "TemplateProgressDict",
+    "TemplateSummary",
+    "TemplateSummaryConfig",
+    "TemplateSummaryConfigDict",
+    "TemplateSummaryDict",
+    "TestTypeInput",
+    "TestTypeInputDict",
+    "TestTypeOutput",
+    "TestTypeOutputDict",
+    "TokenAlreadyExistsException",
+    "TokenAlreadyExistsExceptionDict",
+    "TokenAlreadyExistsExceptionError",
+    "TokenAlreadyExistsExceptionErrorDict",
+    "TypeConfigurationDetails",
+    "TypeConfigurationDetailsDict",
+    "TypeConfigurationIdentifier",
+    "TypeConfigurationIdentifierDict",
+    "TypeConfigurationNotFoundException",
+    "TypeConfigurationNotFoundExceptionDict",
+    "TypeConfigurationNotFoundExceptionError",
+    "TypeConfigurationNotFoundExceptionErrorDict",
+    "TypeFilters",
+    "TypeFiltersDict",
+    "TypeNotFoundException",
+    "TypeNotFoundExceptionDict",
+    "TypeNotFoundExceptionError",
+    "TypeNotFoundExceptionErrorDict",
+    "TypeSummary",
+    "TypeSummaryDict",
+    "TypeVersionSummary",
+    "TypeVersionSummaryDict",
+    "UpdateGeneratedTemplateInput",
+    "UpdateGeneratedTemplateInputDict",
+    "UpdateGeneratedTemplateOutput",
+    "UpdateGeneratedTemplateOutputDict",
+    "UpdateStackInput",
+    "UpdateStackInputDict",
+    "UpdateStackInstancesInput",
+    "UpdateStackInstancesInputDict",
+    "UpdateStackInstancesOutput",
+    "UpdateStackInstancesOutputDict",
+    "UpdateStackOutput",
+    "UpdateStackOutputDict",
+    "UpdateStackSetInput",
+    "UpdateStackSetInputDict",
+    "UpdateStackSetOutput",
+    "UpdateStackSetOutputDict",
+    "UpdateTerminationProtectionInput",
+    "UpdateTerminationProtectionInputDict",
+    "UpdateTerminationProtectionOutput",
+    "UpdateTerminationProtectionOutputDict",
+    "ValidateTemplateInput",
+    "ValidateTemplateInputDict",
+    "ValidateTemplateOutput",
+    "ValidateTemplateOutputDict",
+    "WarningDetail",
+    "WarningDetailDict",
+    "WarningProperty",
+    "WarningPropertyDict",
+    "Warnings",
+    "WarningsDict",
+]
